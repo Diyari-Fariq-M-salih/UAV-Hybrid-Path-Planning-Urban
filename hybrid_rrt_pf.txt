@@ -1,0 +1,16 @@
+=== Hybrid RRT–PF : Running RRT global ===
+
+=== RRT RESULTS ===
+Iterations:        2795
+Computation time:  4.451 s
+Path length:       387.00 m
+====================
+=== Hybrid RRT–PF : PF refinement ===
+
+=== HYBRID RRT–PF METRICS ===
+RRT length:          387.00 m
+Hybrid length:       369.66 m
+Improvement:         4.48 %
+Total time:          4.477 s
+PF iterations:       387
+================================
