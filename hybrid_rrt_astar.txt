@@ -1,0 +1,18 @@
+=== Hybrid RRT–A* : Running RRT global planning ===
+
+=== RRT RESULTS ===
+Iterations:        2798
+Computation time:  4.815 s
+Path length:       414.00 m
+====================
+=== Hybrid RRT–A* : Local A* refinement of RRT path ===
+
+=== HYBRID RRT–A* METRICS ===
+RRT path length:        414.00 m
+Hybrid path length:     360.51 m
+Improvement:            12.92 %
+RRT time:               4.815 s
+Total hybrid time:      134.237 s
+A* segments refined:    20
+A* segments fallback:   41
+================================
