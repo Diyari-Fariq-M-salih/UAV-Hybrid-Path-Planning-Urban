@@ -1,0 +1,16 @@
+=== Hybrid A*–PF : Running A* global planner ===
+
+=== A* RESULTS ===
+Nodes expanded:     638
+Computation time:   7.368 s
+Path length:        273.38 m
+=====================
+=== Hybrid A*–PF : PF refinement ===
+
+=== HYBRID A*–PF METRICS ===
+A* length:           273.38 m
+Hybrid length:       271.60 m
+Improvement:         0.65 %
+Total time:          7.377 s
+PF iterations:       237
+==============================
