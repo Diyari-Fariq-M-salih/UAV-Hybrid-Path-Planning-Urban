@@ -1,0 +1,4 @@
+Hybrid Method	  Base Path m	    Hybrid Path m	   Improvement (%)	Computation Time (s)	    Notes
+A* → PF	            273.38	            271.60	          +0.65%	            7.38	            Smoothest trajectory; A* already near-optimal
+RRT → A*	        414.00	            360.51	         +12.92%	            134.23	            Best improvement; most computationally expensive
+RRT → PF	        387.00	            369.66	         +4.48%	                4.47	            Best real-time performance; smooth and efficient
